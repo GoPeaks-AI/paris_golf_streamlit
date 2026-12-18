@@ -1,0 +1,48 @@
+shot_type,hole_ref,par,club,shot_distance_yds,miss_yds,miss_side
+Tee shot,monroe_h1,4,Dr,189,24.9,right
+Tee shot,monroe_h3,4,Dr,164,0.7,left
+Tee shot,monroe_h8,4,Dr,197,6.6,left
+Tee shot,quail_h4,5,Dr,203,1.4,left
+Tee shot,quail_h5,4,Dr,201,12.3,left
+Tee shot,quail_h8,5,Dr,168,21.3,left
+Tee shot,quail_h10,4,Dr,200,30.9,right
+Tee shot,quail_h17,4,Dr,194,23.1,right
+Tee shot,quail_h18,4,Dr,200,18.6,right
+Tee shot,colonial_h1,4,Dr,168,0.4,left
+Tee shot,colonial_h3,5,Dr,198,10.2,left
+Tee shot,colonial_h6,4,Dr,190,6.2,left
+Tee shot,colonial_h10,5,Dr,176,23.0,left
+Tee shot,rocky_h4,4,5w,142,3.2,right
+Tee shot,rocky_h8,4,Dr,160,5.0,left
+Tee shot,rocky_h13,4,Dr,191,5.3,left
+Tee shot,rocky_h17,4,Dr,219,30.4,right
+Tee shot,oct4_h2,4,Dr,164,4.3,left
+Tee shot,oct4_h3,5,Dr,194,21.7,right
+Tee shot,oct4_h4,4,5w,178,6.6,left
+Tee shot,oct4_h8,4,Dr,176,9.0,right
+Tee shot,oct4_h11,4,Dr,172,12.2,right
+Tee shot,oct4_h13,4,Dr,197,15.1,right
+Approach,monroe_h1,4,7i,123,13.3,
+Approach,monroe_h3,4,9i,96,6.8,
+Approach,quail_h2,4,9i,121,8.7,
+Approach,quail_h3,3,9i,113,15.3,
+Approach,quail_h9,4,Aw,82,11.9,
+Approach,quail_h10,4,7i,128,15.3,
+Approach,quail_h14,5,9i,92,3.7,
+Approach,quail_h15,4,9i,111,12.8,
+Approach,colonial_h1,4,5h,127,11.2,
+Approach,colonial_h2,4,9i,129,21.5,
+Approach,colonial_h11,4,7i,146,18.6,
+Approach,rocky_h2,4,7i,118,14.6,
+Approach,rocky_h6,4,5w,203.9,16.4,
+Approach,rocky_h8,4,9i,124,7.2,
+Approach,rocky_h10,3,9i,134,18.5,
+Approach,rocky_h11,4,60,54.0,10.5,
+Approach,rocky_h13,4,60,55,7.2,
+Approach,rocky_h17,4,60,47,15.3,
+Approach,oct4_h2,4,Pw,102,3.6,
+Approach,oct4_h6,4,60,14,4.2,
+Approach,oct4_h11,4,9i,111,6.4,
+Approach,oct4_h14,4,60,15,4.1,
+Approach,oct4_h16,4,60,46,9.7,
+Approach,oct4_h18,5,60,24,7.1,
