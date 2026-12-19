@@ -3,39 +3,55 @@
 Interactive Streamlit dashboard mirroring the standing five-section Arccos report.
 Six tabs: 1 Summary (D1 benchmarks) · 2 Driving · 3 Approach · 4 Short Game ·
 5 Putting · Club Distances. Shot-level visuals live inside their tabs: the
-driving course map in Driving, the approach green map and distance-vs-miss
-scatter in Approach.
+driving course map in Driving, the approach green map and SG scatter in Approach.
 
-**Driving tab (updated Dec 18, 2026):** course-map dispersion as one Plotly
-figure — tee at the bottom, top-down fairway with rough, bunkers, and yardage
-gridlines (150/175/200/225), with all 23 measured tee-shot ending spots
-(rounds 1–5) as dots (green = inside a 30-yd-wide fairway, red = miss; hover
-for hole/club/distance/miss). A shape selector (Overall / Straight / Dogleg
-left / Dogleg right, Overall default) redraws the fairway shape and shows the
-Arccos aggregate shape SG (straight −0.5, dogleg left +0.1, dogleg right −0.3).
-Overall driving percentages regardless of shape are shown prominently above the
-map from both sources, clearly labeled: report aggregate (6 rounds: fairway
-62%, miss left 19%, miss right 19%) and the plotted sample (23 shots: fairway
-61% 14/23, miss left 9% 2/23, miss right 30% 7/23), with metric tiles
-(fairway %, avg drive, miss side L/R, avg miss) recomputed from the CSV in
-code. Dots are not yet tagged by hole shape, so shape views reframe the same
-shots — captioned as such in the app.
+**Data (re-extracted Dec 18, 2026):** all 6 Arccos rounds shot-by-shot —
+99 holes, 411 shots (Driving 79 · Approach 114 · Short 33, Player page shows
+32 · Recovery 2 · Putting 183), plus **exact hole-by-hole View/Edit reads**
+for hole shape, tee-shot ending side/lateral, and final-approach direction
+vs pin (98 holes). Per-hole shape/side/lateral/direction in the CSVs are
+those exact reads. This replaces the
+old 23-tee-shot / 24-approach subset from the October report. Corrections vs
+the old dashboard: fairways 62% → **63.3% (50/79)**, miss left 17.7% (14),
+miss right 19.0% (15), avg drive **192 yd** (median 194), GIR **69.7%
+(69/99)**, proximity **30 ft on GIR / 41 ft overall** (was 23/38), approach
+SG by band <100 +0.6 / 100–150 +0.6 / 150–200 −0.9 / 200+ −0.2 per round.
+Benchmarks are labeled as benchmarks everywhere — never Paris's stats. No
+credentials, email addresses, home address, or birthdate are in this repo.
 
-**Approach tab (updated Dec 18, 2026):** green-map radial visual — pin at
-center, rings at 10/20 yd, all 24 measured approach shots (rounds 1–5) as
-dots at radius = actual miss, colored by approach-distance band
-(<60 / 60–100 / 100–130 / 130+ yd) with a band selector that filters dots and
-recomputes tiles (avg miss 11.0 yd overall; within 10 yd 11/24; within 15 yd
-17/24; per-band avg miss 8.3 / 7.5 / 11.8 / 17.8 yd — all recomputed from the
-CSV in code). Per-shot miss direction is not in the source data, so dot angle
-is schematic/evenly spread and labeled as such on the chart; compass labels
-show the 6-round aggregate directions (Short 18%, Right 8%, Left 3%, Long 2%,
-GIR 69%).
+**Driving tab:** course-map dispersion, all **79 tee shots** as dots
+(y = actual distance, x = signed lateral estimate, green/purple/red =
+fairway/miss left/miss right; hover hole/club/distance/lie/SG). Overall
+percentages regardless of shape sit above the map (Arccos aggregate
+63.3/17.7/19.0). Shape selector Overall / Straight / Dogleg left / Dogleg
+right filters true subsets — **Straight 50 + Dogleg left 15 + Dogleg right
+14 = 79** — and tiles (shots, fairway %, miss L/R, avg distance, SG/shot)
+recompute per subset. A per-shape stats table sits above the selector:
+Straight 68.0% fairways / −0.04 SG per shot, Dogleg left 66.7% / −0.06,
+Dogleg right 42.9% / −0.17 (the leak). Lateral yards are **estimated from
+Arccos hole-map scale** (Arccos displays no lateral number; `lateral_source`
+column says so, with fairway side-of-center noted); distance, outcome, and
+shape are exact hole-view reads. Map dot sides read 50/15/14 vs the Arccos
+aggregate 50/14/15 — Rocky River Sep 27 H13 reads left (30 yd) on the hole
+map against the round L/R summary; headline percentages keep the Arccos
+aggregate. Low-confidence reads (Monroe H3, Colonial H13 — lateral read
+0–10 yd, plotted at 5 — Rocky River Oct 4 H3, Greensboro H3/H15) and slight
+bends (Quail H1, Colonial H1, Rocky H11) are flagged in the `confidence`
+column of `data/driving_shots.csv`.
 
-**Data:** 6 Arccos rounds, Aug 16 – Oct 18, 2026 (81 holes), verified against the
-October 2026 edition (v14) of the report. Benchmarks (scratch / mid-D1) are labeled
-as benchmarks everywhere — never shown as Paris's stats. No credentials, email
-addresses, home address, or birthdate are in this repo.
+**Approach tab:** green-map radial visual, all **114 approach shots**,
+distance-band selector (<100 / 100–150 / 150–200 / 200+ yd) with subsets
+summing to 114 and tiles recomputing. Filled dots are the **98 final
+approaches** (one per hole except Rocky River Sep 27 H17, which had none):
+radius = proximity to pin — **measured** from first-putt feet when on the
+green (67), **estimated** from next-shot distance when the green was missed
+(31). **Dot angle is the exact hole-view direction vs pin** (`pin_direction`
+column: short 47 · short-right 18 · short-left 15 · long-right 8 ·
+long-left 6 · long 4; short below, long above, combos diagonal, small
+deterministic jitter within each sector so dots separate). Open dots are
+the 16 non-final approaches at schematic angle/radius. Compass labels are
+Arccos aggregate miss counts (Short 16 · Right 8 · Left 3 · Long 2 of 99
+holes, +1 unclassified; GIR 69.7%).
 
 ## Run locally
 
@@ -79,31 +95,31 @@ credentials of any kind; `.gitignore` already excludes
 
 ## Updating the data
 
-New rounds are added by appending a row to `data/rounds.csv` (and refreshing
-`data/club_distances.csv` / `data/shot_misses_rounds1_5.csv` when new Arccos
-pulls land), then pushing. Category cuts labeled "rounds 1–5" in the app are
-Arccos aggregates hardcoded from the v14 report; update them in
-`paris_golf_stats.py` when a new report edition recomputes them. Never estimate a
-metric Arccos does not report — omit it instead.
+Append rounds to `data/rounds.csv` and shot rows to `data/all_shots.csv`,
+`data/driving_shots.csv`, and `data/approach_shots.csv` from a fresh Arccos
+pull (shot-by-shot + hole-by-hole View/Edit), refresh
+`data/club_distances.csv`, then push. Keep subset math closed: shape counts
+must sum to total tee shots, band counts to total approaches. Label every
+estimated value as estimated in its source column.
 
 ## Known data limits / omitted metrics
 
-- Shot-level miss plots cover rounds 1–5 only (23 tee misses, 24 approach
-  misses, measured hole-by-hole). Round 6 (Oct 18) shot-level measurements were
-  pending the next Arccos pull in the source report and are **not estimated**.
-- SG-by-cut charts (hole shape, approach distance/terrain, up-and-down) are
-  Arccos 5-round aggregates; no round-6 cut was published.
-- Per-round driving distance/accuracy exists for only 5 of 6 rounds (Rocky
-  River Oct 4 never published one), so that scatter is omitted rather than
-  shown with a gap filled in.
-- The Driving course map plots measured ending spots (distance + signed miss),
-  not GPS traces, and dots carry no hole-shape tag yet — shape views reframe
-  the same shots against each fairway shape (shape SG is the Arccos aggregate
-  cut). True map views for other facets still need per-shot coordinates
-  exported from Arccos; the email report's other map dots are representative
-  positions matched to measured percentages, so the dashboard does not
-  reproduce them as fake locations.
+- Tee-shot lateral yards are estimated from Arccos hole-map scale — Arccos
+  displays no lateral number. Ending side (F/L/R), hole shape, and
+  final-approach pin direction are exact hole-view reads; low-confidence
+  reads are flagged per row.
+- One-hole discrepancy: map dot sides total 50 fairway / 15 left / 14 right
+  vs Arccos aggregate 50/14/15 (Rocky River Sep 27 H13). Headline
+  percentages use the Arccos aggregate.
+- Final-approach proximity on the green is measured (first-putt feet);
+  missed-green proximity is a next-shot-distance proxy (estimated).
+  Final-approach dot angle is the exact hole-view direction vs pin;
+  non-final approaches (16) have schematic angle/radius only. Compass
+  miss-direction counts are Arccos aggregates.
+- Short-game count: shot-by-shot sums to 33, Arccos Player page shows 32 —
+  noted, not resolved. Sep 27 approach story GIR (65%) disagrees with its
+  scorecard (11/18); dashboard uses 69/99 overall.
 - 3 wood and 6 iron have smart distance only in Arccos (no Low/High band);
-  6-iron longest (113) disagrees with its smart distance (145) in Arccos
-  itself — both shown as displayed.
+  6-iron longest disagrees with its smart distance in Arccos itself — both
+  shown as displayed.
 - Mid-D1 benchmarks are approximate external proxies, not exact NCAA statistics.

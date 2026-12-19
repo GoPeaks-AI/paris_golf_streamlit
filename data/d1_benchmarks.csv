@@ -1,7 +1,7 @@
 metric,paris,mid_d1_benchmark,unit,better_when
 Scoring average (18-hole rounds),74.8,76.0,strokes,lower
 Driver smart distance,199,250,yds,higher
-Greens in regulation,69,65,%,higher
-Fairways hit,62,60,%,higher
+Greens in regulation,69.7,65,%,higher
+Fairways hit,63.3,60,%,higher
 Up & down 0–25 yds,42,55,%,higher
-3-putts per round,1.1,0.5,per round,lower
+3-putts per 18 holes,0.4,0.5,per round,lower

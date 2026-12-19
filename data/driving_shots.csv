@@ -1,0 +1,80 @@
+round,date,course,hole,par,club,distance_yds,result_lie,hole_shape,sg,confidence,end_side,lateral_yds,lateral_source
+1,2026-08-16,Monroe CC,1,4,Dr,189.0,Rough,Straight,-0.13,high,R,25.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map
+1,2026-08-16,Monroe CC,3,4,Dr,164.0,Rough,Straight,-0.22,low,L,-20.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; low-confidence read
+1,2026-08-16,Monroe CC,4,5,Dr,205.0,Fairway,Straight,0.05,high,F,15.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway right of center
+1,2026-08-16,Monroe CC,5,4,Dr,195.0,Fairway,Straight,0.03,high,F,0.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway center
+1,2026-08-16,Monroe CC,6,5,Dr,211.0,Fairway,Dogleg left,-0.01,high,F,20.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway right of center
+1,2026-08-16,Monroe CC,7,4,Dr,201.0,Fairway,Straight,0.1,high,F,0.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway center
+1,2026-08-16,Monroe CC,8,4,Dr,197.0,Rough,Straight,-0.07,high,L,-20.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map
+2,2026-08-22,Quail Ridge GC,1,4,Dr,219.0,Fairway,Dogleg left,0.18,medium,F,0.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; slight dogleg left; fairway center
+2,2026-08-22,Quail Ridge GC,2,4,Dr,222.0,Fairway,Straight,0.17,high,F,0.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway center
+2,2026-08-22,Quail Ridge GC,4,5,Dr,203.0,Rough,Straight,-0.15,high,L,-25.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map
+2,2026-08-22,Quail Ridge GC,5,4,Dr,201.0,Rough,Straight,-0.03,high,L,-20.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map
+2,2026-08-22,Quail Ridge GC,6,4,Dr,216.0,Fairway,Straight,0.16,high,F,-5.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway left of center
+2,2026-08-22,Quail Ridge GC,8,5,Dr,168.0,Rough,Straight,-0.33,high,R,25.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map
+2,2026-08-22,Quail Ridge GC,9,4,Dr,201.0,Fairway,Dogleg left,0.05,high,F,15.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway right of center
+2,2026-08-22,Quail Ridge GC,10,4,Dr,200.0,Rough,Straight,-0.04,high,R,20.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map
+2,2026-08-22,Quail Ridge GC,12,4,Dr,206.0,Fairway,Dogleg left,0.12,high,F,15.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway right of center
+2,2026-08-22,Quail Ridge GC,14,5,Dr,200.0,Fairway,Dogleg right,-0.16,high,F,15.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway right of center
+2,2026-08-22,Quail Ridge GC,15,4,Dr,225.0,Fairway,Dogleg right,0.16,high,F,0.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway center
+2,2026-08-22,Quail Ridge GC,16,5,Dr,193.0,Fairway,Dogleg right,0.03,high,F,15.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway right of center
+2,2026-08-22,Quail Ridge GC,17,4,Dr,194.0,Rough,Straight,-0.03,high,L,-20.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map
+2,2026-08-22,Quail Ridge GC,18,4,Dr,200.0,Rough,Straight,-0.05,high,R,20.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map
+3,2026-09-06,Colonial CC,1,4,Dr,168.0,Rough,Dogleg right,-0.23,medium,L,-20.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; slight dogleg right
+3,2026-09-06,Colonial CC,2,4,Dr,188.0,Fairway,Straight,0.0,high,F,0.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway center
+3,2026-09-06,Colonial CC,3,5,Dr,198.0,Rough,Dogleg right,-0.3,high,L,-25.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map
+3,2026-09-06,Colonial CC,5,4,Dr,195.0,Fairway,Straight,-0.04,high,F,0.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway center
+3,2026-09-06,Colonial CC,6,4,Dr,190.0,Rough,Straight,-0.09,high,L,-15.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map
+3,2026-09-06,Colonial CC,7,4,Dr,189.0,Fairway,Dogleg right,0.0,high,F,-10.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway left of center
+3,2026-09-06,Colonial CC,9,5,Dr,210.0,Fairway,Dogleg left,0.0,high,F,10.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway right of center
+3,2026-09-06,Colonial CC,10,5,Dr,176.0,Rough,Dogleg right,-0.36,high,L,-20.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map
+3,2026-09-06,Colonial CC,11,4,Dr,199.0,Fairway,Straight,0.08,high,F,-15.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway left of center
+3,2026-09-06,Colonial CC,12,4,Dr,172.0,Fairway,Straight,-0.06,high,F,0.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway center
+3,2026-09-06,Colonial CC,13,4,Dr,199.0,Fairway,Straight,0.1,low,F,5.0,"exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; low-confidence read; lateral read 0-10 yd, plotted at 5"
+3,2026-09-06,Colonial CC,14,5,Dr,205.0,Fairway,Straight,0.0,high,F,15.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway right of center
+3,2026-09-06,Colonial CC,16,4,Dr,191.0,Fairway,Dogleg right,0.03,high,F,15.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway right of center
+3,2026-09-06,Colonial CC,18,4,5h,151.0,Fairway,Dogleg left,-0.21,high,F,10.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway right of center
+4,2026-09-27,Rocky River GC,1,4,Dr,216.0,Fairway,Straight,0.17,high,F,0.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway center
+4,2026-09-27,Rocky River GC,2,4,Dr,203.0,Fairway,Straight,0.08,high,F,5.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway right of center
+4,2026-09-27,Rocky River GC,3,5,Dr,211.0,Fairway,Dogleg left,-0.04,high,F,0.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway center
+4,2026-09-27,Rocky River GC,4,4,5w,142.0,Sand,Dogleg right,-0.56,high,L,-25.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; finished in sand
+4,2026-09-27,Rocky River GC,6,4,Dr,204.0,Fairway,Straight,-0.01,high,F,0.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway center
+4,2026-09-27,Rocky River GC,7,4,Dr,166.0,Fairway,Straight,-0.07,high,F,0.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway center
+4,2026-09-27,Rocky River GC,8,4,Dr,160.0,Rough,Straight,-0.22,high,L,-20.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map
+4,2026-09-27,Rocky River GC,9,4,Dr,192.0,Fairway,Straight,0.05,high,F,-15.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway left of center
+4,2026-09-27,Rocky River GC,11,4,Dr,154.0,Fairway,Dogleg right,-0.25,medium,F,-15.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; slight dogleg right; fairway left of center
+4,2026-09-27,Rocky River GC,12,5,Dr,193.0,Fairway,Straight,-0.16,high,F,-15.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway left of center
+4,2026-09-27,Rocky River GC,13,4,Dr,191.0,Rough,Dogleg left,-0.14,high,L,-30.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; map side conflicts with round L/R summary
+4,2026-09-27,Rocky River GC,14,4,Dr,167.0,Fairway,Straight,-0.08,high,F,0.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway center
+4,2026-09-27,Rocky River GC,16,4,Dr,186.0,Fairway,Straight,0.02,high,F,-5.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway left of center
+4,2026-09-27,Rocky River GC,17,4,Dr,219.0,Rough,Straight,0.05,high,R,25.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map
+4,2026-09-27,Rocky River GC,18,5,Dr,190.0,Fairway,Straight,-0.14,high,F,15.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway right of center
+5,2026-10-04,Rocky River GC,1,4,Dr,196.0,Fairway,Straight,0.07,high,F,0.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway center
+5,2026-10-04,Rocky River GC,2,4,Dr,164.0,Rough,Straight,-0.24,high,R,20.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map
+5,2026-10-04,Rocky River GC,3,5,Dr,194.0,Rough,Dogleg left,-0.33,low,L,-20.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; low-confidence read
+5,2026-10-04,Rocky River GC,4,4,5w,178.0,Rough,Dogleg right,-0.2,high,L,-20.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map
+5,2026-10-04,Rocky River GC,6,4,Dr,194.0,Fairway,Straight,-0.03,high,F,5.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway right of center
+5,2026-10-04,Rocky River GC,7,4,7w,171.0,Fairway,Straight,-0.07,high,F,15.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway right of center
+5,2026-10-04,Rocky River GC,8,4,Dr,177.0,Rough,Straight,-0.15,high,R,20.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map
+5,2026-10-04,Rocky River GC,9,4,Dr,187.0,Fairway,Straight,0.04,high,F,-15.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway left of center
+5,2026-10-04,Rocky River GC,11,4,Dr,172.0,Rough,Dogleg right,-0.14,medium,R,35.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; slight dogleg right
+5,2026-10-04,Rocky River GC,12,5,Dr,199.0,Fairway,Straight,-0.15,high,F,-5.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway left of center
+5,2026-10-04,Rocky River GC,13,4,Dr,197.0,Rough,Dogleg left,-0.21,high,R,20.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map
+5,2026-10-04,Rocky River GC,14,4,Dr,189.0,Fairway,Straight,0.07,high,F,15.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway right of center
+5,2026-10-04,Rocky River GC,16,4,Dr,183.0,Fairway,Straight,-0.08,high,F,15.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway right of center
+5,2026-10-04,Rocky River GC,17,4,5w,179.0,Fairway,Straight,-0.06,high,F,-15.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway left of center
+5,2026-10-04,Rocky River GC,18,5,Dr,191.0,Fairway,Straight,-0.17,high,F,15.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway right of center
+6,2026-10-18,Greensboro National GC,1,4,Dr,209.0,Rough,Straight,0.01,high,R,15.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map
+6,2026-10-18,Greensboro National GC,2,4,Dr,202.0,Fairway,Straight,0.08,high,F,0.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway center
+6,2026-10-18,Greensboro National GC,3,5,Dr,204.0,Rough,Dogleg right,-0.12,low,R,15.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; low-confidence read
+6,2026-10-18,Greensboro National GC,5,4,Dr,204.0,Fairway,Straight,0.0,high,F,0.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway center
+6,2026-10-18,Greensboro National GC,6,5,Dr,209.0,Fairway,Dogleg left,-0.06,high,F,10.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway right of center
+6,2026-10-18,Greensboro National GC,7,4,Dr,207.0,Fairway,Dogleg left,0.09,high,F,8.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway right of center
+6,2026-10-18,Greensboro National GC,9,4,Dr,188.0,Fairway,Dogleg left,-0.11,high,F,12.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway right of center
+6,2026-10-18,Greensboro National GC,10,4,Dr,194.0,Fairway,Straight,0.06,high,F,-10.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway left of center
+6,2026-10-18,Greensboro National GC,12,4,5w,180.0,Rough,Dogleg left,-0.15,high,R,25.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map
+6,2026-10-18,Greensboro National GC,13,4,Dr,212.0,Fairway,Straight,0.06,high,F,-12.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway left of center
+6,2026-10-18,Greensboro National GC,14,4,Dr,193.0,Rough,Dogleg left,-0.1,high,R,18.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map
+6,2026-10-18,Greensboro National GC,15,5,Dr,185.0,Rough,Dogleg right,-0.29,low,R,15.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; slight dogleg right; low-confidence read
+6,2026-10-18,Greensboro National GC,17,4,5w,162.0,Rough,Straight,-0.25,high,L,-15.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map
+6,2026-10-18,Greensboro National GC,18,5,Dr,189.0,Fairway,Straight,-0.16,high,F,-5.0,exact Arccos hole-view read Dec 18 2026; lateral estimated from hole map; fairway left of center

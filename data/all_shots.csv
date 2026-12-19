@@ -1,0 +1,412 @@
+round,date,course,hole,par,seq,club,distance,unit,start_lie,result_lie,category,sg
+1,2026-08-16,Monroe CC,1,4,1,Dr,189.0,y,Tee,Rough,DR,-0.13
+1,2026-08-16,Monroe CC,1,4,2,7i,123.0,y,Rough,Rough,APP,-0.38
+1,2026-08-16,Monroe CC,1,4,3,60°,31.0,y,Rough,Green,SHORT,-0.21
+1,2026-08-16,Monroe CC,1,4,4,Pu,30.0,ft,G,Green,PUTT,0.02
+1,2026-08-16,Monroe CC,1,4,5,Pu,2.0,ft,G,入洞,PUTT,0.04
+1,2026-08-16,Monroe CC,2,3,1,Pw,112.0,y,Tee,Green,APP,0.27
+1,2026-08-16,Monroe CC,2,3,2,Pu,14.0,ft,Green,Green,PUTT,-0.2
+1,2026-08-16,Monroe CC,2,3,3,Pu,2.0,ft,Green,入洞,PUTT,0.04
+1,2026-08-16,Monroe CC,3,4,1,Dr,164.0,y,Tee,Rough,DR,-0.22
+1,2026-08-16,Monroe CC,3,4,2,9i,96.0,y,Rough,Sand,APP,-0.46
+1,2026-08-16,Monroe CC,3,4,3,60°,11.0,y,Sand,Green,SHORT,0.39
+1,2026-08-16,Monroe CC,3,4,4,Pu,5.0,ft,Green,Green,PUTT,-0.7
+1,2026-08-16,Monroe CC,3,4,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
+1,2026-08-16,Monroe CC,4,5,1,Dr,205.0,y,Tee,Fairway,DR,0.05
+1,2026-08-16,Monroe CC,4,5,2,5h,112.0,y,Fairway,Fairway,APP,-0.48
+1,2026-08-16,Monroe CC,4,5,3,60°,30.0,y,Fairway,Green,SHORT,-0.17
+1,2026-08-16,Monroe CC,4,5,4,Pu,23.0,ft,Green,Green,PUTT,-0.06
+1,2026-08-16,Monroe CC,4,5,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
+1,2026-08-16,Monroe CC,5,4,1,Dr,195.0,y,Tee,Fairway,DR,0.03
+1,2026-08-16,Monroe CC,5,4,2,60°,50.0,y,Fairway,Green,APP,0.31
+1,2026-08-16,Monroe CC,5,4,3,Pu,8.0,ft,Green,入洞,PUTT,0.61
+1,2026-08-16,Monroe CC,6,5,1,Dr,211.0,y,Tee,Fairway,DR,-0.01
+1,2026-08-16,Monroe CC,6,5,2,7w,141.0,y,Fairway,Rough,APP,-0.24
+1,2026-08-16,Monroe CC,6,5,3,Sw,21.0,y,Rough,Green,SHORT,-0.22
+1,2026-08-16,Monroe CC,6,5,4,Pu,14.0,ft,Green,Green,PUTT,-0.2
+1,2026-08-16,Monroe CC,6,5,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
+1,2026-08-16,Monroe CC,7,4,1,Dr,201.0,y,Tee,Fairway,DR,0.1
+1,2026-08-16,Monroe CC,7,4,2,Aw,88.0,y,Fairway,Green,APP,0.09
+1,2026-08-16,Monroe CC,7,4,3,Pu,25.0,ft,Green,Green,PUTT,-0.04
+1,2026-08-16,Monroe CC,7,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+1,2026-08-16,Monroe CC,8,4,1,Dr,197.0,y,Tee,Rough,DR,-0.07
+1,2026-08-16,Monroe CC,8,4,2,9i,126.0,y,Rough,Green,APP,0.29
+1,2026-08-16,Monroe CC,8,4,3,Pu,28.0,ft,Green,Green,PUTT,0.0
+1,2026-08-16,Monroe CC,8,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+1,2026-08-16,Monroe CC,9,3,1,9i,116.0,y,Tee,Green,APP,0.14
+1,2026-08-16,Monroe CC,9,3,2,Pu,25.0,ft,Green,Green,PUTT,-0.04
+1,2026-08-16,Monroe CC,9,3,3,Pu,2.0,ft,Green,入洞,PUTT,0.04
+2,2026-08-22,Quail Ridge GC,1,4,1,Dr,219.0,y,Tee,Fairway,DR,0.18
+2,2026-08-22,Quail Ridge GC,1,4,2,Sw,84.0,y,Fairway,Green,APP,0.0
+2,2026-08-22,Quail Ridge GC,1,4,3,Pu,27.0,ft,Green,Green,PUTT,-0.01
+2,2026-08-22,Quail Ridge GC,1,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+2,2026-08-22,Quail Ridge GC,2,4,1,Dr,222.0,y,Tee,Fairway,DR,0.17
+2,2026-08-22,Quail Ridge GC,2,4,2,9i,121.0,y,Fairway,Rough,APP,-0.44
+2,2026-08-22,Quail Ridge GC,2,4,3,Sw,15.0,y,Rough,Green,SHORT,-0.01
+2,2026-08-22,Quail Ridge GC,2,4,4,Pu,8.0,ft,Green,Green,PUTT,-0.43
+2,2026-08-22,Quail Ridge GC,2,4,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
+2,2026-08-22,Quail Ridge GC,3,3,1,9i,113.0,y,Tee,Sand,APP,-0.64
+2,2026-08-22,Quail Ridge GC,3,3,2,60°,8.0,y,Sand,Green,SHORT,-0.25
+2,2026-08-22,Quail Ridge GC,3,3,3,Pu,29.0,ft,Green,Green,PUTT,0.01
+2,2026-08-22,Quail Ridge GC,3,3,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+2,2026-08-22,Quail Ridge GC,4,5,1,Dr,203.0,y,Tee,Rough,DR,-0.15
+2,2026-08-22,Quail Ridge GC,4,5,2,5w,167.0,y,Rough,Fairway,APP,-0.04
+2,2026-08-22,Quail Ridge GC,4,5,3,60°,59.0,y,Fairway,Green,SHORT,-0.15
+2,2026-08-22,Quail Ridge GC,4,5,4,Pu,29.0,ft,Green,Green,PUTT,0.01
+2,2026-08-22,Quail Ridge GC,4,5,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
+2,2026-08-22,Quail Ridge GC,5,4,1,Dr,201.0,y,Tee,Rough,DR,-0.03
+2,2026-08-22,Quail Ridge GC,5,4,2,8i,125.0,y,Rough,Green,APP,0.06
+2,2026-08-22,Quail Ridge GC,5,4,3,Pu,49.0,ft,Green,Green,PUTT,0.22
+2,2026-08-22,Quail Ridge GC,5,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+2,2026-08-22,Quail Ridge GC,6,4,1,Dr,216.0,y,Tee,Fairway,DR,0.16
+2,2026-08-22,Quail Ridge GC,6,4,2,Pw,110.0,y,Fairway,Green,APP,0.29
+2,2026-08-22,Quail Ridge GC,6,4,3,Pu,14.0,ft,Green,Green,PUTT,-0.2
+2,2026-08-22,Quail Ridge GC,6,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+2,2026-08-22,Quail Ridge GC,7,3,1,9i,128.0,y,Tee,Green,APP,0.24
+2,2026-08-22,Quail Ridge GC,7,3,2,Pu,20.0,ft,Green,Green,PUTT,-0.1
+2,2026-08-22,Quail Ridge GC,7,3,3,Pu,2.0,ft,Green,入洞,PUTT,0.04
+2,2026-08-22,Quail Ridge GC,8,5,1,Dr,168.0,y,Tee,Rough,DR,-0.33
+2,2026-08-22,Quail Ridge GC,8,5,2,5w,171.0,y,Rough,Rough,APP,-0.06
+2,2026-08-22,Quail Ridge GC,8,5,3,Aw,90.0,y,Rough,Green,APP,0.28
+2,2026-08-22,Quail Ridge GC,8,5,4,Pu,21.0,ft,Green,Green,PUTT,-0.08
+2,2026-08-22,Quail Ridge GC,8,5,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
+2,2026-08-22,Quail Ridge GC,9,4,1,Dr,201.0,y,Tee,Fairway,DR,0.05
+2,2026-08-22,Quail Ridge GC,9,4,2,Aw,82.0,y,Fairway,Sand,APP,-0.81
+2,2026-08-22,Quail Ridge GC,9,4,3,60°,17.0,y,Sand,Green,SHORT,0.0
+2,2026-08-22,Quail Ridge GC,9,4,4,Pu,14.0,ft,Green,Green,PUTT,-0.2
+2,2026-08-22,Quail Ridge GC,9,4,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
+2,2026-08-22,Quail Ridge GC,10,4,1,Dr,200.0,y,Tee,Rough,DR,-0.04
+2,2026-08-22,Quail Ridge GC,10,4,2,7i,128.0,y,Rough,Sand,APP,-0.32
+2,2026-08-22,Quail Ridge GC,10,4,3,60°,21.0,y,Sand,Green,SHORT,-0.44
+2,2026-08-22,Quail Ridge GC,10,4,4,Pu,35.0,ft,Green,Green,PUTT,0.08
+2,2026-08-22,Quail Ridge GC,10,4,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
+2,2026-08-22,Quail Ridge GC,11,3,1,Aw,82.0,y,Tee,Green,APP,0.14
+2,2026-08-22,Quail Ridge GC,11,3,2,Pu,15.0,ft,Green,Green,PUTT,-0.18
+2,2026-08-22,Quail Ridge GC,11,3,3,Pu,2.0,ft,Green,入洞,PUTT,0.04
+2,2026-08-22,Quail Ridge GC,12,4,1,Dr,206.0,y,Tee,Fairway,DR,0.12
+2,2026-08-22,Quail Ridge GC,12,4,2,Pw,99.0,y,Fairway,Green,APP,0.02
+2,2026-08-22,Quail Ridge GC,12,4,3,Pu,36.0,ft,Green,Green,PUTT,0.09
+2,2026-08-22,Quail Ridge GC,12,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+2,2026-08-22,Quail Ridge GC,13,3,1,9i,113.0,y,Tee,Green,APP,-0.07
+2,2026-08-22,Quail Ridge GC,13,3,2,Pu,40.0,ft,Green,Green,PUTT,0.14
+2,2026-08-22,Quail Ridge GC,13,3,3,Pu,2.0,ft,Green,入洞,PUTT,0.04
+2,2026-08-22,Quail Ridge GC,14,5,1,Dr,200.0,y,Tee,Fairway,DR,-0.16
+2,2026-08-22,Quail Ridge GC,14,5,2,Pw,100.0,y,Fairway,Rough,APP,-0.57
+2,2026-08-22,Quail Ridge GC,14,5,3,9i,93.0,y,Rough,Rough,APP,-0.47
+2,2026-08-22,Quail Ridge GC,14,5,4,Sw,30.0,y,Rough,Green,SHORT,0.34
+2,2026-08-22,Quail Ridge GC,14,5,5,Pu,6.0,ft,Green,Green,PUTT,-0.6
+2,2026-08-22,Quail Ridge GC,14,5,6,Pu,2.0,ft,Green,入洞,PUTT,0.04
+2,2026-08-22,Quail Ridge GC,15,4,1,Dr,225.0,y,Tee,Fairway,DR,0.16
+2,2026-08-22,Quail Ridge GC,15,4,2,9i,111.0,y,Fairway,Rough,APP,-0.46
+2,2026-08-22,Quail Ridge GC,15,4,3,Sw,22.0,y,Rough,Green,SHORT,0.35
+2,2026-08-22,Quail Ridge GC,15,4,4,Pu,5.0,ft,Green,Green,PUTT,-0.7
+2,2026-08-22,Quail Ridge GC,15,4,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
+2,2026-08-22,Quail Ridge GC,16,5,1,Dr,193.0,y,Tee,Fairway,DR,0.03
+2,2026-08-22,Quail Ridge GC,16,5,2,7i,111.0,y,Fairway,Fairway,APP,-0.47
+2,2026-08-22,Quail Ridge GC,16,5,3,60°,34.0,y,Fairway,Green,SHORT,0.21
+2,2026-08-22,Quail Ridge GC,16,5,4,Pu,7.0,ft,Green,Green,PUTT,-0.51
+2,2026-08-22,Quail Ridge GC,16,5,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
+2,2026-08-22,Quail Ridge GC,17,4,1,Dr,194.0,y,Tee,Rough,DR,-0.03
+2,2026-08-22,Quail Ridge GC,17,4,2,9i,117.0,y,Rough,Green,APP,0.07
+2,2026-08-22,Quail Ridge GC,17,4,3,Pu,52.0,ft,Green,Green,PUTT,-0.25
+2,2026-08-22,Quail Ridge GC,17,4,4,Pu,7.0,ft,Green,Green,PUTT,-0.51
+2,2026-08-22,Quail Ridge GC,17,4,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
+2,2026-08-22,Quail Ridge GC,18,4,1,Dr,200.0,y,Tee,Rough,DR,-0.05
+2,2026-08-22,Quail Ridge GC,18,4,2,Aw,99.0,y,Rough,Green,APP,0.29
+2,2026-08-22,Quail Ridge GC,18,4,3,Pu,19.0,ft,Green,Green,PUTT,-0.11
+2,2026-08-22,Quail Ridge GC,18,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+3,2026-09-06,Colonial CC,1,4,1,Dr,168.0,y,Tee,Rough,DR,-0.23
+3,2026-09-06,Colonial CC,1,4,2,5h,127.0,y,Rough,Fairway,APP,-0.3
+3,2026-09-06,Colonial CC,1,4,3,60°,27.0,y,Fairway,Green,SHORT,-0.2
+3,2026-09-06,Colonial CC,1,4,4,Pu,22.0,ft,Green,Green,PUTT,-0.07
+3,2026-09-06,Colonial CC,1,4,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
+3,2026-09-06,Colonial CC,2,4,1,Dr,188.0,y,Tee,Fairway,DR,0.0
+3,2026-09-06,Colonial CC,2,4,2,9i,129.0,y,Fairway,Rough,APP,-0.47
+3,2026-09-06,Colonial CC,2,4,3,Sw,15.0,y,Rough,Green,SHORT,-0.2
+3,2026-09-06,Colonial CC,2,4,4,Pu,14.0,ft,Green,入洞,PUTT,0.84
+3,2026-09-06,Colonial CC,3,5,1,Dr,198.0,y,Tee,Rough,DR,-0.3
+3,2026-09-06,Colonial CC,3,5,2,5w,178.0,y,Rough,Fairway,APP,0.02
+3,2026-09-06,Colonial CC,3,5,3,60°,56.0,y,Fairway,Green,APP,0.17
+3,2026-09-06,Colonial CC,3,5,4,Pu,12.0,ft,Green,Green,PUTT,-0.25
+3,2026-09-06,Colonial CC,3,5,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
+3,2026-09-06,Colonial CC,4,3,1,9i,112.0,y,Tee,Green,APP,-0.14
+3,2026-09-06,Colonial CC,4,3,2,Pu,57.0,ft,Green,Green,PUTT,0.29
+3,2026-09-06,Colonial CC,4,3,3,Pu,2.0,ft,Green,入洞,PUTT,0.04
+3,2026-09-06,Colonial CC,5,4,1,Dr,195.0,y,Tee,Fairway,DR,-0.04
+3,2026-09-06,Colonial CC,5,4,2,5h,170.0,y,Fairway,Green,APP,0.51
+3,2026-09-06,Colonial CC,5,4,3,Pu,22.0,ft,Green,Green,PUTT,-0.07
+3,2026-09-06,Colonial CC,5,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+3,2026-09-06,Colonial CC,6,4,1,Dr,190.0,y,Tee,Rough,DR,-0.09
+3,2026-09-06,Colonial CC,6,4,2,Sw,80.0,y,Rough,Green,APP,0.41
+3,2026-09-06,Colonial CC,6,4,3,Pu,11.0,ft,Green,Green,PUTT,-0.28
+3,2026-09-06,Colonial CC,6,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+3,2026-09-06,Colonial CC,7,4,1,Dr,189.0,y,Tee,Fairway,DR,0.0
+3,2026-09-06,Colonial CC,7,4,2,Sw,85.0,y,Fairway,Green,APP,0.15
+3,2026-09-06,Colonial CC,7,4,3,Pu,18.0,ft,Green,Green,PUTT,-0.13
+3,2026-09-06,Colonial CC,7,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+3,2026-09-06,Colonial CC,8,3,1,8i,136.0,y,Tee,Green,APP,0.36
+3,2026-09-06,Colonial CC,8,3,2,Pu,17.0,ft,Green,入洞,PUTT,0.9
+3,2026-09-06,Colonial CC,9,5,1,Dr,210.0,y,Tee,Fairway,DR,0.0
+3,2026-09-06,Colonial CC,9,5,2,5w,135.0,y,Fairway,Sand,APP,-0.71
+3,2026-09-06,Colonial CC,9,5,3,Aw,78.0,y,Sand,Green,APP,1.02
+3,2026-09-06,Colonial CC,9,5,4,Pu,6.0,ft,Green,入洞,PUTT,0.44
+3,2026-09-06,Colonial CC,10,5,1,Dr,176.0,y,Tee,Rough,DR,-0.36
+3,2026-09-06,Colonial CC,10,5,2,5w,190.0,y,Rough,Fairway,APP,-0.02
+3,2026-09-06,Colonial CC,10,5,3,60°,60.0,y,Fairway,Green,APP,0.05
+3,2026-09-06,Colonial CC,10,5,4,Pu,20.0,ft,Green,Green,PUTT,-0.1
+3,2026-09-06,Colonial CC,10,5,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
+3,2026-09-06,Colonial CC,11,4,1,Dr,199.0,y,Tee,Fairway,DR,0.08
+3,2026-09-06,Colonial CC,11,4,2,7i,146.0,y,Fairway,Rough,APP,-0.27
+3,2026-09-06,Colonial CC,11,4,3,Sw,19.0,y,Rough,Green,SHORT,-0.32
+3,2026-09-06,Colonial CC,11,4,4,Pu,16.0,ft,Green,入洞,PUTT,0.88
+3,2026-09-06,Colonial CC,12,4,1,Dr,172.0,y,Tee,Fairway,DR,-0.06
+3,2026-09-06,Colonial CC,12,4,2,Sw,86.0,y,Fairway,Green,APP,0.45
+3,2026-09-06,Colonial CC,12,4,3,Pu,8.0,ft,Green,Green,PUTT,-0.43
+3,2026-09-06,Colonial CC,12,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+3,2026-09-06,Colonial CC,13,4,1,Dr,199.0,y,Tee,Fairway,DR,0.1
+3,2026-09-06,Colonial CC,13,4,2,9i,116.0,y,Fairway,Green,APP,0.3
+3,2026-09-06,Colonial CC,13,4,3,Pu,16.0,ft,Green,Green,PUTT,-0.16
+3,2026-09-06,Colonial CC,13,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+3,2026-09-06,Colonial CC,14,5,1,Dr,205.0,y,Tee,Fairway,DR,0.0
+3,2026-09-06,Colonial CC,14,5,2,5h,147.0,y,Fairway,Fairway,APP,-0.05
+3,2026-09-06,Colonial CC,14,5,3,Sw,13.0,y,Fairway,Green,SHORT,-0.37
+3,2026-09-06,Colonial CC,14,5,4,Pu,13.0,ft,Green,Green,PUTT,-0.22
+3,2026-09-06,Colonial CC,14,5,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
+3,2026-09-06,Colonial CC,15,3,1,Pw,119.0,y,Tee,Green,APP,-0.15
+3,2026-09-06,Colonial CC,15,3,2,Pu,45.0,ft,Green,Green,PUTT,0.18
+3,2026-09-06,Colonial CC,15,3,3,Pu,2.0,ft,Green,入洞,PUTT,0.04
+3,2026-09-06,Colonial CC,16,4,1,Dr,191.0,y,Tee,Fairway,DR,0.03
+3,2026-09-06,Colonial CC,16,4,2,60°,54.0,y,Fairway,Green,APP,0.18
+3,2026-09-06,Colonial CC,16,4,3,Pu,10.0,ft,Green,入洞,PUTT,0.72
+3,2026-09-06,Colonial CC,17,3,1,Pw,110.0,y,Tee,Green,APP,0.56
+3,2026-09-06,Colonial CC,17,3,2,Pu,7.0,ft,Green,Green,PUTT,-0.51
+3,2026-09-06,Colonial CC,17,3,3,Pu,2.0,ft,Green,入洞,PUTT,0.04
+3,2026-09-06,Colonial CC,18,4,1,5h,151.0,y,Tee,Fairway,DR,-0.21
+3,2026-09-06,Colonial CC,18,4,2,Pw,110.0,y,Fairway,Green,APP,0.05
+3,2026-09-06,Colonial CC,18,4,3,Pu,31.0,ft,Green,Green,PUTT,0.03
+3,2026-09-06,Colonial CC,18,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+4,2026-09-27,Rocky River GC,1,4,1,Dr,216.0,y,Tee,Fairway,DR,0.17
+4,2026-09-27,Rocky River GC,1,4,2,Aw,90.0,y,Fairway,Green,APP,0.13
+4,2026-09-27,Rocky River GC,1,4,3,Pu,23.0,ft,Green,Green,PUTT,-0.07
+4,2026-09-27,Rocky River GC,1,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+4,2026-09-27,Rocky River GC,2,4,1,Dr,203.0,y,Tee,Fairway,DR,0.08
+4,2026-09-27,Rocky River GC,2,4,2,7i,118.0,y,Fairway,Rough,APP,-0.55
+4,2026-09-27,Rocky River GC,2,4,3,60°,30.0,y,Rough,Green,SHORT,0.01
+4,2026-09-27,Rocky River GC,2,4,4,Pu,14.0,ft,Green,Green,PUTT,-0.2
+4,2026-09-27,Rocky River GC,2,4,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
+4,2026-09-27,Rocky River GC,3,5,1,Dr,211.0,y,Tee,Fairway,DR,-0.04
+4,2026-09-27,Rocky River GC,3,5,2,5w,166.0,y,Fairway,Rough,APP,-0.44
+4,2026-09-27,Rocky River GC,3,5,3,60°,48.0,y,Rough,Green,APP,0.49
+4,2026-09-27,Rocky River GC,3,5,4,Pu,7.0,ft,Green,Green,PUTT,-0.51
+4,2026-09-27,Rocky River GC,3,5,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
+4,2026-09-27,Rocky River GC,4,4,1,5w,142.0,y,Tee,Sand,DR,-0.56
+4,2026-09-27,Rocky River GC,4,4,2,Sw,95.0,y,Sand,Green,APP,0.5
+4,2026-09-27,Rocky River GC,4,4,3,Pu,24.0,ft,Green,Green,PUTT,-0.05
+4,2026-09-27,Rocky River GC,4,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+4,2026-09-27,Rocky River GC,5,3,1,Pw,106.0,y,Tee,Green,APP,0.16
+4,2026-09-27,Rocky River GC,5,3,2,Pu,20.0,ft,Green,Green,PUTT,-0.1
+4,2026-09-27,Rocky River GC,5,3,3,Pu,2.0,ft,Green,入洞,PUTT,0.04
+4,2026-09-27,Rocky River GC,6,4,1,Dr,204.0,y,Tee,Fairway,DR,-0.01
+4,2026-09-27,Rocky River GC,6,4,2,5w,204.0,y,Fairway,Rough,APP,-0.49
+4,2026-09-27,Rocky River GC,6,4,3,Sw,35.0,y,Rough,Green,SHORT,0.05
+4,2026-09-27,Rocky River GC,6,4,4,Pu,15.0,ft,Green,入洞,PUTT,0.86
+4,2026-09-27,Rocky River GC,7,4,1,Dr,166.0,y,Tee,Fairway,DR,-0.07
+4,2026-09-27,Rocky River GC,7,4,2,Pw,112.0,y,Fairway,Green,APP,0.55
+4,2026-09-27,Rocky River GC,7,4,3,Pu,8.0,ft,Green,Green,PUTT,-0.43
+4,2026-09-27,Rocky River GC,7,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+4,2026-09-27,Rocky River GC,8,4,1,Dr,160.0,y,Tee,Rough,DR,-0.22
+4,2026-09-27,Rocky River GC,8,4,2,9i,124.0,y,Rough,Rough,APP,-0.25
+4,2026-09-27,Rocky River GC,8,4,3,60°,16.0,y,Rough,Green,SHORT,-0.3
+4,2026-09-27,Rocky River GC,8,4,4,Pu,16.0,ft,Green,Green,PUTT,-0.16
+4,2026-09-27,Rocky River GC,8,4,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
+4,2026-09-27,Rocky River GC,9,4,1,Dr,192.0,y,Tee,Fairway,DR,0.05
+4,2026-09-27,Rocky River GC,9,4,2,8i,136.0,y,Fairway,Green,APP,0.31
+4,2026-09-27,Rocky River GC,9,4,3,Pu,23.0,ft,Green,Green,PUTT,-0.06
+4,2026-09-27,Rocky River GC,9,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+4,2026-09-27,Rocky River GC,10,3,1,9i,134.0,y,Tee,Rough,APP,-0.47
+4,2026-09-27,Rocky River GC,10,3,2,60°,27.0,y,Rough,Green,SHORT,-0.33
+4,2026-09-27,Rocky River GC,10,3,3,Pu,24.0,ft,Green,Green,PUTT,-0.05
+4,2026-09-27,Rocky River GC,10,3,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+4,2026-09-27,Rocky River GC,11,4,1,Dr,154.0,y,Tee,Fairway,DR,-0.25
+4,2026-09-27,Rocky River GC,11,4,2,5w,137.0,y,Fairway,Fairway,APP,-0.34
+4,2026-09-27,Rocky River GC,11,4,3,60°,54.0,y,Fairway,Green,APP,0.04
+4,2026-09-27,Rocky River GC,11,4,4,Pu,18.0,ft,Green,Green,PUTT,-0.13
+4,2026-09-27,Rocky River GC,11,4,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
+4,2026-09-27,Rocky River GC,12,5,1,Dr,193.0,y,Tee,Fairway,DR,-0.16
+4,2026-09-27,Rocky River GC,12,5,2,5w,162.0,y,Fairway,Rough,APP,-0.25
+4,2026-09-27,Rocky River GC,12,5,3,60°,41.0,y,Rough,Green,APP,-0.22
+4,2026-09-27,Rocky River GC,12,5,4,Pu,49.0,ft,Green,Green,PUTT,0.22
+4,2026-09-27,Rocky River GC,12,5,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
+4,2026-09-27,Rocky River GC,13,4,1,Dr,191.0,y,Tee,Rough,DR,-0.14
+4,2026-09-27,Rocky River GC,13,4,2,60°,55.0,y,Rough,Fairway,APP,-0.17
+4,2026-09-27,Rocky River GC,13,4,3,60°,8.0,y,Fairway,Green,SHORT,0.24
+4,2026-09-27,Rocky River GC,13,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+4,2026-09-27,Rocky River GC,14,4,1,Dr,167.0,y,Tee,Fairway,DR,-0.08
+4,2026-09-27,Rocky River GC,14,4,2,9i,127.0,y,Fairway,Green,APP,-0.24
+4,2026-09-27,Rocky River GC,14,4,3,Pu,70.0,ft,Green,Green,PUTT,0.36
+4,2026-09-27,Rocky River GC,14,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+4,2026-09-27,Rocky River GC,15,3,1,Pw,123.0,y,Tee,Green,APP,-0.17
+4,2026-09-27,Rocky River GC,15,3,2,Pu,49.0,ft,Green,Green,PUTT,0.22
+4,2026-09-27,Rocky River GC,15,3,3,Pu,2.0,ft,Green,入洞,PUTT,0.04
+4,2026-09-27,Rocky River GC,16,4,1,Dr,186.0,y,Tee,Fairway,DR,0.02
+4,2026-09-27,Rocky River GC,16,4,2,8i,143.0,y,Fairway,Green,APP,0.95
+4,2026-09-27,Rocky River GC,16,4,3,Pu,5.0,ft,Green,Green,PUTT,-0.7
+4,2026-09-27,Rocky River GC,16,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+4,2026-09-27,Rocky River GC,17,4,1,Dr,219.0,y,Tee,Rough,DR,0.05
+4,2026-09-27,Rocky River GC,17,4,2,60°,47.0,y,Rough,Rough,SHORT,-0.4
+4,2026-09-27,Rocky River GC,17,4,3,60°,4.0,y,Rough,Green,SHORT,-0.01
+4,2026-09-27,Rocky River GC,17,4,4,Pu,5.0,ft,Green,入洞,PUTT,0.34
+4,2026-09-27,Rocky River GC,18,5,1,Dr,190.0,y,Tee,Fairway,DR,-0.14
+4,2026-09-27,Rocky River GC,18,5,2,5w,176.0,y,Fairway,Fairway,APP,-0.01
+4,2026-09-27,Rocky River GC,18,5,3,Sw,90.0,y,Fairway,Green,APP,0.01
+4,2026-09-27,Rocky River GC,18,5,4,Pu,28.0,ft,Green,Green,PUTT,0.0
+4,2026-09-27,Rocky River GC,18,5,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
+5,2026-10-04,Rocky River GC,1,4,1,Dr,196.0,y,Tee,Fairway,DR,0.07
+5,2026-10-04,Rocky River GC,1,4,2,Aw,88.0,y,Fairway,Green,APP,0.12
+5,2026-10-04,Rocky River GC,1,4,3,Pu,22.0,ft,Green,Green,PUTT,-0.07
+5,2026-10-04,Rocky River GC,1,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+5,2026-10-04,Rocky River GC,2,4,1,Dr,164.0,y,Tee,Rough,DR,-0.24
+5,2026-10-04,Rocky River GC,2,4,2,7w,77.0,y,Rough,Fairway,RECOVERY,-0.5
+5,2026-10-04,Rocky River GC,2,4,3,Pw,102.0,y,Fairway,Green,APP,0.21
+5,2026-10-04,Rocky River GC,2,4,4,Pu,17.0,ft,Green,Green,PUTT,-0.14
+5,2026-10-04,Rocky River GC,2,4,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
+5,2026-10-04,Rocky River GC,3,5,1,Dr,194.0,y,Tee,Rough,DR,-0.33
+5,2026-10-04,Rocky River GC,3,5,2,5w,140.0,y,Rough,Fairway,APP,-0.17
+5,2026-10-04,Rocky River GC,3,5,3,Sw,81.0,y,Fairway,Green,APP,0.11
+5,2026-10-04,Rocky River GC,3,5,4,Pu,22.0,ft,Green,Green,PUTT,-0.08
+5,2026-10-04,Rocky River GC,3,5,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
+5,2026-10-04,Rocky River GC,4,4,1,5w,178.0,y,Tee,Rough,DR,-0.2
+5,2026-10-04,Rocky River GC,4,4,2,60°,68.0,y,Rough,Green,APP,-0.15
+5,2026-10-04,Rocky River GC,4,4,3,Pu,54.0,ft,Green,Green,PUTT,0.26
+5,2026-10-04,Rocky River GC,4,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+5,2026-10-04,Rocky River GC,5,3,1,Pw,108.0,y,Tee,Green,APP,0.23
+5,2026-10-04,Rocky River GC,5,3,2,Pu,15.0,ft,Green,入洞,PUTT,0.86
+5,2026-10-04,Rocky River GC,6,4,1,Dr,194.0,y,Tee,Fairway,DR,-0.03
+5,2026-10-04,Rocky River GC,6,4,2,5h,159.0,y,Fairway,Rough,APP,-0.14
+5,2026-10-04,Rocky River GC,6,4,3,60°,14.0,y,Rough,Green,SHORT,0.52
+5,2026-10-04,Rocky River GC,6,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+5,2026-10-04,Rocky River GC,7,4,1,7w,171.0,y,Tee,Fairway,DR,-0.07
+5,2026-10-04,Rocky River GC,7,4,2,Pw,114.0,y,Fairway,Green,APP,0.03
+5,2026-10-04,Rocky River GC,7,4,3,Pu,33.0,ft,Green,Green,PUTT,0.06
+5,2026-10-04,Rocky River GC,7,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+5,2026-10-04,Rocky River GC,8,4,1,Dr,177.0,y,Tee,Rough,DR,-0.15
+5,2026-10-04,Rocky River GC,8,4,2,Pw,99.0,y,Rough,Green,APP,0.28
+5,2026-10-04,Rocky River GC,8,4,3,Pu,23.0,ft,Green,Green,PUTT,-0.06
+5,2026-10-04,Rocky River GC,8,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+5,2026-10-04,Rocky River GC,9,4,1,Dr,187.0,y,Tee,Fairway,DR,0.04
+5,2026-10-04,Rocky River GC,9,4,2,7i,150.0,y,Fairway,Green,APP,0.05
+5,2026-10-04,Rocky River GC,9,4,3,Pu,47.0,ft,Green,Green,PUTT,0.2
+5,2026-10-04,Rocky River GC,9,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+5,2026-10-04,Rocky River GC,10,3,1,9i,165.0,y,Tee,Green,APP,0.23
+5,2026-10-04,Rocky River GC,10,3,2,Pu,36.0,ft,Green,Green,PUTT,0.09
+5,2026-10-04,Rocky River GC,10,3,3,Pu,2.0,ft,Green,入洞,PUTT,0.04
+5,2026-10-04,Rocky River GC,11,4,1,Dr,172.0,y,Tee,Rough,DR,-0.14
+5,2026-10-04,Rocky River GC,11,4,2,7i,55.0,y,Rough,Rough,RECOVERY,-0.79
+5,2026-10-04,Rocky River GC,11,4,3,9i,111.0,y,Rough,Green,APP,0.29
+5,2026-10-04,Rocky River GC,11,4,4,Pu,26.0,ft,Green,Green,PUTT,-0.03
+5,2026-10-04,Rocky River GC,11,4,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
+5,2026-10-04,Rocky River GC,12,5,1,Dr,199.0,y,Tee,Fairway,DR,-0.15
+5,2026-10-04,Rocky River GC,12,5,2,5w,142.0,y,Fairway,Fairway,APP,-0.37
+5,2026-10-04,Rocky River GC,12,5,3,60°,90.0,y,Fairway,Green,APP,0.16
+5,2026-10-04,Rocky River GC,12,5,4,Pu,27.0,ft,Green,Green,PUTT,-0.01
+5,2026-10-04,Rocky River GC,12,5,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
+5,2026-10-04,Rocky River GC,13,4,1,Dr,197.0,y,Tee,Rough,DR,-0.21
+5,2026-10-04,Rocky River GC,13,4,2,Sw,86.0,y,Rough,Green,APP,0.05
+5,2026-10-04,Rocky River GC,13,4,3,Pu,36.0,ft,Green,Green,PUTT,0.09
+5,2026-10-04,Rocky River GC,13,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+5,2026-10-04,Rocky River GC,14,4,1,Dr,189.0,y,Tee,Fairway,DR,0.07
+5,2026-10-04,Rocky River GC,14,4,2,Pw,116.0,y,Fairway,Rough,APP,-0.52
+5,2026-10-04,Rocky River GC,14,4,3,60°,15.0,y,Rough,Green,SHORT,-0.05
+5,2026-10-04,Rocky River GC,14,4,4,Pu,8.0,ft,Green,入洞,PUTT,0.67
+5,2026-10-04,Rocky River GC,15,3,1,9i,119.0,y,Tee,Green,APP,0.26
+5,2026-10-04,Rocky River GC,15,3,2,Pu,17.0,ft,Green,Green,PUTT,-0.14
+5,2026-10-04,Rocky River GC,15,3,3,Pu,2.0,ft,Green,入洞,PUTT,0.04
+5,2026-10-04,Rocky River GC,16,4,1,Dr,183.0,y,Tee,Fairway,DR,-0.08
+5,2026-10-04,Rocky River GC,16,4,2,5h,127.0,y,Fairway,Rough,APP,-0.55
+5,2026-10-04,Rocky River GC,16,4,3,60°,46.0,y,Rough,Green,SHORT,0.0
+5,2026-10-04,Rocky River GC,16,4,4,Pu,24.0,ft,Green,Green,PUTT,-0.05
+5,2026-10-04,Rocky River GC,16,4,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
+5,2026-10-04,Rocky River GC,17,4,1,5w,179.0,y,Tee,Fairway,DR,-0.06
+5,2026-10-04,Rocky River GC,17,4,2,Sw,80.0,y,Fairway,Green,APP,0.09
+5,2026-10-04,Rocky River GC,17,4,3,Pu,22.0,ft,Green,Green,PUTT,-0.07
+5,2026-10-04,Rocky River GC,17,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+5,2026-10-04,Rocky River GC,18,5,1,Dr,191.0,y,Tee,Fairway,DR,-0.17
+5,2026-10-04,Rocky River GC,18,5,2,5w,145.0,y,Fairway,Fairway,APP,-0.09
+5,2026-10-04,Rocky River GC,18,5,3,7i,152.0,y,Fairway,Rough,APP,-0.53
+5,2026-10-04,Rocky River GC,18,5,4,60°,24.0,y,Rough,Green,SHORT,-0.18
+5,2026-10-04,Rocky River GC,18,5,5,Pu,24.0,ft,Green,Green,PUTT,-0.05
+5,2026-10-04,Rocky River GC,18,5,6,Pu,2.0,ft,Green,入洞,PUTT,0.04
+6,2026-10-18,Greensboro National GC,1,4,1,Dr,209.0,y,Tee,Rough,DR,0.01
+6,2026-10-18,Greensboro National GC,1,4,2,Pw,107.0,y,Rough,Green,APP,0.07
+6,2026-10-18,Greensboro National GC,1,4,3,Pu,47.0,ft,Green,Green,PUTT,0.19
+6,2026-10-18,Greensboro National GC,1,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+6,2026-10-18,Greensboro National GC,2,4,1,Dr,202.0,y,Tee,Fairway,DR,0.08
+6,2026-10-18,Greensboro National GC,2,4,2,Aw,91.0,y,Fairway,Green,APP,0.07
+6,2026-10-18,Greensboro National GC,2,4,3,Pu,23.0,ft,Green,入洞,PUTT,0.98
+6,2026-10-18,Greensboro National GC,3,5,1,Dr,204.0,y,Tee,Rough,DR,-0.12
+6,2026-10-18,Greensboro National GC,3,5,2,5h,138.0,y,Rough,Rough,APP,-0.14
+6,2026-10-18,Greensboro National GC,3,5,3,8i,122.0,y,Rough,Sand,APP,-0.55
+6,2026-10-18,Greensboro National GC,3,5,4,Sw,34.0,y,Sand,Green,SHORT,0.77
+6,2026-10-18,Greensboro National GC,3,5,5,Pu,4.0,ft,Green,Green,PUTT,-0.82
+6,2026-10-18,Greensboro National GC,3,5,6,Pu,2.0,ft,Green,入洞,PUTT,0.04
+6,2026-10-18,Greensboro National GC,4,3,1,8i,126.0,y,Tee,Rough,APP,-0.33
+6,2026-10-18,Greensboro National GC,4,3,2,Sw,19.0,y,Rough,Green,SHORT,-0.18
+6,2026-10-18,Greensboro National GC,4,3,3,Pu,11.0,ft,Green,入洞,PUTT,0.76
+6,2026-10-18,Greensboro National GC,5,4,1,Dr,204.0,y,Tee,Fairway,DR,0.0
+6,2026-10-18,Greensboro National GC,5,4,2,5h,148.0,y,Fairway,Green,APP,0.04
+6,2026-10-18,Greensboro National GC,5,4,3,Pu,64.0,ft,Green,Green,PUTT,-0.16
+6,2026-10-18,Greensboro National GC,5,4,4,Pu,7.0,ft,Green,Green,PUTT,-0.51
+6,2026-10-18,Greensboro National GC,5,4,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
+6,2026-10-18,Greensboro National GC,6,5,1,Dr,209.0,y,Tee,Fairway,DR,-0.06
+6,2026-10-18,Greensboro National GC,6,5,2,5w,161.0,y,Fairway,Fairway,APP,-0.02
+6,2026-10-18,Greensboro National GC,6,5,3,7i,135.0,y,Fairway,Green,APP,0.79
+6,2026-10-18,Greensboro National GC,6,5,4,Pu,6.0,ft,Green,Green,PUTT,-0.6
+6,2026-10-18,Greensboro National GC,6,5,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
+6,2026-10-18,Greensboro National GC,7,4,1,Dr,207.0,y,Tee,Fairway,DR,0.09
+6,2026-10-18,Greensboro National GC,7,4,2,9i,104.0,y,Fairway,Green,APP,0.6
+6,2026-10-18,Greensboro National GC,7,4,3,Pu,7.0,ft,Green,Green,PUTT,-0.51
+6,2026-10-18,Greensboro National GC,7,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+6,2026-10-18,Greensboro National GC,8,3,1,6i,114.0,y,Tee,Green,APP,0.16
+6,2026-10-18,Greensboro National GC,8,3,2,Pu,24.0,ft,Green,Green,PUTT,-0.05
+6,2026-10-18,Greensboro National GC,8,3,3,Pu,2.0,ft,Green,入洞,PUTT,0.04
+6,2026-10-18,Greensboro National GC,9,4,1,Dr,188.0,y,Tee,Fairway,DR,-0.11
+6,2026-10-18,Greensboro National GC,9,4,2,7w,154.0,y,Fairway,Sand,APP,-0.4
+6,2026-10-18,Greensboro National GC,9,4,3,60°,31.0,y,Sand,Green,SHORT,0.21
+6,2026-10-18,Greensboro National GC,9,4,4,Pu,10.0,ft,Green,Green,PUTT,-0.32
+6,2026-10-18,Greensboro National GC,9,4,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
+6,2026-10-18,Greensboro National GC,10,4,1,Dr,194.0,y,Tee,Fairway,DR,0.06
+6,2026-10-18,Greensboro National GC,10,4,2,8i,119.0,y,Fairway,Sand,APP,-0.62
+6,2026-10-18,Greensboro National GC,10,4,3,60°,25.0,y,Sand,Green,SHORT,0.78
+6,2026-10-18,Greensboro National GC,10,4,4,Pu,3.0,ft,Green,Green,PUTT,-0.95
+6,2026-10-18,Greensboro National GC,10,4,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
+6,2026-10-18,Greensboro National GC,11,3,1,7i,141.0,y,Tee,Green,APP,0.17
+6,2026-10-18,Greensboro National GC,11,3,2,Pu,28.0,ft,Green,Green,PUTT,0.0
+6,2026-10-18,Greensboro National GC,11,3,3,Pu,2.0,ft,Green,入洞,PUTT,0.04
+6,2026-10-18,Greensboro National GC,12,4,1,5w,180.0,y,Tee,Rough,DR,-0.15
+6,2026-10-18,Greensboro National GC,12,4,2,5h,160.0,y,Rough,Green,APP,0.4
+6,2026-10-18,Greensboro National GC,12,4,3,Pu,28.0,ft,Green,入洞,PUTT,1.04
+6,2026-10-18,Greensboro National GC,13,4,1,Dr,212.0,y,Tee,Fairway,DR,0.06
+6,2026-10-18,Greensboro National GC,13,4,2,5h,137.0,y,Fairway,Rough,APP,-0.36
+6,2026-10-18,Greensboro National GC,13,4,3,Sw,24.0,y,Rough,Green,SHORT,0.17
+6,2026-10-18,Greensboro National GC,13,4,4,Pu,7.0,ft,Green,入洞,PUTT,0.53
+6,2026-10-18,Greensboro National GC,14,4,1,Dr,193.0,y,Tee,Rough,DR,-0.1
+6,2026-10-18,Greensboro National GC,14,4,2,9i,124.0,y,Rough,Green,APP,0.33
+6,2026-10-18,Greensboro National GC,14,4,3,Pu,27.0,ft,Green,Green,PUTT,-0.01
+6,2026-10-18,Greensboro National GC,14,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+6,2026-10-18,Greensboro National GC,15,5,1,Dr,185.0,y,Tee,Rough,DR,-0.29
+6,2026-10-18,Greensboro National GC,15,5,2,5w,192.0,y,Rough,Rough,APP,-0.02
+6,2026-10-18,Greensboro National GC,15,5,3,8i,115.0,y,Rough,Rough,APP,-0.42
+6,2026-10-18,Greensboro National GC,15,5,4,60°,28.0,y,Rough,Green,SHORT,0.13
+6,2026-10-18,Greensboro National GC,15,5,5,Pu,9.0,ft,Green,Green,PUTT,-0.37
+6,2026-10-18,Greensboro National GC,15,5,6,Pu,2.0,ft,Green,入洞,PUTT,0.04
+6,2026-10-18,Greensboro National GC,16,3,1,8i,130.0,y,Tee,Green,APP,0.65
+6,2026-10-18,Greensboro National GC,16,3,2,Pu,7.0,ft,Green,入洞,PUTT,0.53
+6,2026-10-18,Greensboro National GC,17,4,1,5w,162.0,y,Tee,Rough,DR,-0.25
+6,2026-10-18,Greensboro National GC,17,4,2,Aw,94.0,y,Rough,Green,APP,0.69
+6,2026-10-18,Greensboro National GC,17,4,3,Pu,7.0,ft,Green,Green,PUTT,-0.51
+6,2026-10-18,Greensboro National GC,17,4,4,Pu,2.0,ft,Green,入洞,PUTT,0.04
+6,2026-10-18,Greensboro National GC,18,5,1,Dr,189.0,y,Tee,Fairway,DR,-0.16
+6,2026-10-18,Greensboro National GC,18,5,2,5w,144.0,y,Fairway,Fairway,APP,-0.09
+6,2026-10-18,Greensboro National GC,18,5,3,5h,128.0,y,Fairway,Green,APP,0.18
+6,2026-10-18,Greensboro National GC,18,5,4,Pu,25.0,ft,Green,Green,PUTT,-0.04
+6,2026-10-18,Greensboro National GC,18,5,5,Pu,2.0,ft,Green,入洞,PUTT,0.04
