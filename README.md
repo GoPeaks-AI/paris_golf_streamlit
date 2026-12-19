@@ -1,8 +1,36 @@
 # Paris Chen — Golf Game Analysis Dashboard
 
-Interactive Streamlit dashboard mirroring the standing five-section Arccos report
-(Summary with D1 benchmarks · Driving · Approach · Short Game · Putting), plus a
-club-distance explorer and shot-level miss plots.
+Interactive Streamlit dashboard mirroring the standing five-section Arccos report.
+Six tabs: 1 Summary (D1 benchmarks) · 2 Driving · 3 Approach · 4 Short Game ·
+5 Putting · Club Distances. Shot-level visuals live inside their tabs: the
+driving course map in Driving, the approach green map and distance-vs-miss
+scatter in Approach.
+
+**Driving tab (updated Dec 18, 2026):** course-map dispersion as one Plotly
+figure — tee at the bottom, top-down fairway with rough, bunkers, and yardage
+gridlines (150/175/200/225), with all 23 measured tee-shot ending spots
+(rounds 1–5) as dots (green = inside a 30-yd-wide fairway, red = miss; hover
+for hole/club/distance/miss). A shape selector (Overall / Straight / Dogleg
+left / Dogleg right, Overall default) redraws the fairway shape and shows the
+Arccos aggregate shape SG (straight −0.5, dogleg left +0.1, dogleg right −0.3).
+Overall driving percentages regardless of shape are shown prominently above the
+map from both sources, clearly labeled: report aggregate (6 rounds: fairway
+62%, miss left 19%, miss right 19%) and the plotted sample (23 shots: fairway
+61% 14/23, miss left 9% 2/23, miss right 30% 7/23), with metric tiles
+(fairway %, avg drive, miss side L/R, avg miss) recomputed from the CSV in
+code. Dots are not yet tagged by hole shape, so shape views reframe the same
+shots — captioned as such in the app.
+
+**Approach tab (updated Dec 18, 2026):** green-map radial visual — pin at
+center, rings at 10/20 yd, all 24 measured approach shots (rounds 1–5) as
+dots at radius = actual miss, colored by approach-distance band
+(<60 / 60–100 / 100–130 / 130+ yd) with a band selector that filters dots and
+recomputes tiles (avg miss 11.0 yd overall; within 10 yd 11/24; within 15 yd
+17/24; per-band avg miss 8.3 / 7.5 / 11.8 / 17.8 yd — all recomputed from the
+CSV in code). Per-shot miss direction is not in the source data, so dot angle
+is schematic/evenly spread and labeled as such on the chart; compass labels
+show the 6-round aggregate directions (Short 18%, Right 8%, Left 3%, Long 2%,
+GIR 69%).
 
 **Data:** 6 Arccos rounds, Aug 16 – Oct 18, 2026 (81 holes), verified against the
 October 2026 edition (v14) of the report. Benchmarks (scratch / mid-D1) are labeled
@@ -68,10 +96,13 @@ metric Arccos does not report — omit it instead.
 - Per-round driving distance/accuracy exists for only 5 of 6 rounds (Rocky
   River Oct 4 never published one), so that scatter is omitted rather than
   shown with a gap filled in.
-- True map-view shot plots need per-shot coordinates exported from Arccos; the
-  email report's map dots are representative positions matched to measured
-  percentages, not GPS traces, so the dashboard shows a labeled placeholder
-  explaining this instead of fake locations.
+- The Driving course map plots measured ending spots (distance + signed miss),
+  not GPS traces, and dots carry no hole-shape tag yet — shape views reframe
+  the same shots against each fairway shape (shape SG is the Arccos aggregate
+  cut). True map views for other facets still need per-shot coordinates
+  exported from Arccos; the email report's other map dots are representative
+  positions matched to measured percentages, so the dashboard does not
+  reproduce them as fake locations.
 - 3 wood and 6 iron have smart distance only in Arccos (no Low/High band);
   6-iron longest (113) disagrees with its smart distance (145) in Arccos
   itself — both shown as displayed.
